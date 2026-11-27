@@ -9,7 +9,7 @@
   &nbsp; · &nbsp;
   <a href="https://github.com/MHazeemShafi">GitHub</a>
 </p>
----
+
 
 <h2 align="center">ABOUT ME</h2>
 
