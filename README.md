@@ -1,11 +1,14 @@
- <p align="center">
-  <h1 align="center">Mohammed Hazeem Shafi</h1>
+<h1 align="center">Mohammed Hazeem Shafi</h1>
+
+<p align="center">
   <strong>Computer Science Engineering Student | Software Developer</strong>
-  <br/><br/>
-  <a href="https://hazeemshafi.vercel.app/">Portfolio</a> &nbsp; · &nbsp;
-  <a href="https://github.com/MHazeemShafi">GitHub</a>
 </p>
 
+<p align="center">
+  <a href="https://hazeemshafi.vercel.app/">Portfolio</a>
+  &nbsp; · &nbsp;
+  <a href="https://github.com/MHazeemShafi">GitHub</a>
+</p>
 ---
 
 <h2 align="center">ABOUT ME</h2>
