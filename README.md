@@ -1,6 +1,5 @@
-# Mohammed Hazeem Shafi
-
-<p align="center">
+ <p align="center">
+  <h1 align="center">Mohammed Hazeem Shafi</h1>
   <strong>Computer Science Engineering Student | Software Developer</strong>
   <br/><br/>
   <a href="https://hazeemshafi.vercel.app/">Portfolio</a> &nbsp; · &nbsp;
@@ -35,7 +34,7 @@
       <a href="https://github.com/MHazeemShafi/air-mesh">VIEW REPOSITORY</a>
     </td>
     <td width="50%" align="center" valign="top">
-      <h3>NYXVISION</h3>
+      <h3>NEXVISION</h3>
       <p><strong>Computer Vision Application</strong></p>
       <p>Computer vision application focused on object detection, tracking, and visual analysis.</p>
       <p>
@@ -85,21 +84,8 @@
 
 ---
 
-<h2 align="center">GITHUB STATISTICS</h2>
-
 <p align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=MHazeemShafi&show_icons=true&hide_border=true&theme=default&title_color=2563EB&icon_color=2563EB"/>
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MHazeemShafi&layout=compact&hide_border=true&theme=default&title_color=2563EB"/>
-</p>
-
-<p align="center">
-  <img width="65%" src="https://streak-stats.demolab.com?user=MHazeemShafi&hide_border=true&theme=default"/>
-</p>
-
----
-
-<p align="center">
-  <strong>BUILDING • LEARNING • CREATING</strong>
+  <strong>BUILDING · LEARNING · CREATING</strong>
   <br/><br/>
   <a href="https://github.com/MHazeemShafi">github.com/MHazeemShafi</a>
 </p>
