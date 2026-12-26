@@ -8,23 +8,36 @@
   <a href="https://hazeemshafi.vercel.app/">Portfolio</a>
   &nbsp; · &nbsp;
   <a href="https://github.com/MHazeemShafi">GitHub</a>
-</p>
-
-
-<h2 align="center">ABOUT ME</h2>
-
-<p align="center">
-  Computer Science Engineering student interested in software development,<br/>
-  web technologies, and computer vision. Focused on building practical<br/>
-  applications and continuously developing technical skills.
+  &nbsp; · &nbsp;
+  <a href="https://www.linkedin.com/in/mohammed-hazeem-shafi-b06aa9386/">LinkedIn</a>
 </p>
 
 ---
 
-<h2 align="center">FEATURED PROJECTS</h2>
+<h2 align="center">ABOUT</h2>
+
+<p align="center">
+  Computer Science Engineering undergraduate at P.A. College of Engineering.<br/>
+  Interested in software development, AI/ML, and building useful applications.
+</p>
+
+---
+
+<h2 align="center">SELECTED PROJECTS</h2>
 
 <table align="center">
   <tr>
+    <td width="50%" align="center" valign="top">
+      <h3>FINDIT</h3>
+      <p><strong>Windows Desktop Search</strong></p>
+      <p>A local-first desktop search app for Windows, featuring a Spotlight-inspired floating search interface, file indexing, full-text search, and previews.</p>
+      <p>
+        <img src="https://img.shields.io/badge/C%23-.NET-512BD4?style=flat-square&logo=dotnet&logoColor=white"/>
+        <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB"/>
+        <img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white"/>
+      </p>
+      <p><em>Source repository is currently private.</em></p>
+    </td>
     <td width="50%" align="center" valign="top">
       <h3>AIRMESH</h3>
       <p><strong>Air Quality Monitoring Platform</strong></p>
@@ -36,30 +49,27 @@
       </p>
       <a href="https://github.com/MHazeemShafi/air-mesh">VIEW REPOSITORY</a>
     </td>
+  </tr>
+  <tr>
     <td width="50%" align="center" valign="top">
-      <h3>NEXVISION</h3>
-      <p><strong>Computer Vision Application</strong></p>
-      <p>Computer vision application focused on object detection, tracking, and visual analysis.</p>
+      <h3>NEXSIGHT</h3>
+      <p><strong>Computer Vision Project</strong></p>
+      <p>A computer vision project focused on visual analysis and intelligent detection.</p>
       <p>
         <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
         <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white"/>
-        <img src="https://img.shields.io/badge/YOLO-111827?style=flat-square"/>
       </p>
       <a href="https://github.com/MHazeemShafi/NexSight">VIEW REPOSITORY</a>
     </td>
-  </tr>
-  <tr>
-    <td colspan="2" align="center" valign="top">
-      <h3>PIXELSHRINK</h3>
-      <p><strong>Browser-Based Image Compression Tool</strong></p>
+    <td width="50%" align="center" valign="top">
+      <h3>PIXEL SHRINK</h3>
+      <p><strong>Browser-Based Image Compression</strong></p>
       <p>Image compression with batch processing, local processing, and ZIP export.</p>
       <p>
         <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=111111"/>
         <img src="https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white"/>
-        <img src="https://img.shields.io/badge/Canvas_API-2563EB?style=flat-square"/>
-        <img src="https://img.shields.io/badge/JSZip-475569?style=flat-square"/>
       </p>
-      <a href="https://github.com/MHazeemShafi/PixelShrink">REPOSITORY</a>
+      <a href="https://github.com/MHazeemShafi/PixelShrink">VIEW REPOSITORY</a>
       &nbsp; · &nbsp;
       <a href="https://mhazeemshafi.github.io/PixelShrink/">LIVE DEMO</a>
     </td>
@@ -72,23 +82,21 @@
 
 <p align="center"><strong>LANGUAGES</strong></p>
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=js,python,java,c,mysql" />
+  <img src="https://skillicons.dev/icons?i=js,python,java,c,mysql,cs" />
 </p>
 
 <p align="center"><strong>DEVELOPMENT</strong></p>
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=react,vite,html,css,tailwind,supabase" />
+  <img src="https://skillicons.dev/icons?i=react,vite,html,css,tailwind,supabase,dotnet" />
 </p>
 
 <p align="center"><strong>TOOLS</strong></p>
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,opencv" />
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,opencv,sqlite" />
 </p>
 
 ---
 
 <p align="center">
-  <strong>BUILDING · LEARNING · CREATING</strong>
-  <br/><br/>
   <a href="https://github.com/MHazeemShafi">github.com/MHazeemShafi</a>
 </p>
