@@ -18,7 +18,7 @@
 
 <p align="center">
   Computer Science Engineering undergraduate at P.A. College of Engineering.<br/>
-  Interested in software development, AI/ML, and building useful applications.
+  Interested in software development, AI/ML, and building practical applications.
 </p>
 
 ---
@@ -30,18 +30,18 @@
     <td width="50%" align="center" valign="top">
       <h3>FINDIT</h3>
       <p><strong>Windows Desktop Search</strong></p>
-      <p>A local-first desktop search app for Windows, featuring a Spotlight-inspired floating search interface, file indexing, full-text search, and previews.</p>
+      <p>A local-first Windows search application with a floating keyboard-driven interface, file indexing, full-text search, filters, and result previews.</p>
       <p>
         <img src="https://img.shields.io/badge/C%23-.NET-512BD4?style=flat-square&logo=dotnet&logoColor=white"/>
         <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB"/>
         <img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white"/>
       </p>
-      <p><em>Source repository is currently private.</em></p>
+      <a href="https://github.com/MHazeemShafi/FINDIT">VIEW REPOSITORY</a>
     </td>
     <td width="50%" align="center" valign="top">
       <h3>AIRMESH</h3>
       <p><strong>Air Quality Monitoring Platform</strong></p>
-      <p>Environmental monitoring with interactive pollution maps, live data, analytics, and pollution alerts.</p>
+      <p>Environmental monitoring with interactive pollution maps, source-reported measurements, analytics, and configurable pollution alerts.</p>
       <p>
         <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB"/>
         <img src="https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white"/>
@@ -54,7 +54,7 @@
     <td width="50%" align="center" valign="top">
       <h3>NEXSIGHT</h3>
       <p><strong>Computer Vision Project</strong></p>
-      <p>A computer vision project focused on visual analysis and intelligent detection.</p>
+      <p>A computer vision project focused on visual analysis and object detection.</p>
       <p>
         <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
         <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white"/>
@@ -64,7 +64,7 @@
     <td width="50%" align="center" valign="top">
       <h3>PIXEL SHRINK</h3>
       <p><strong>Browser-Based Image Compression</strong></p>
-      <p>Image compression with batch processing, local processing, and ZIP export.</p>
+      <p>A browser-based image compression tool with batch processing, local file handling, and ZIP export.</p>
       <p>
         <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=111111"/>
         <img src="https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white"/>
